@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taskmaster"
+version = "0.1.0"
+description = "⚡ Terminal productivity tool — tasks, habits, focus sessions."
+authors = [{ name = "Andrulio"}]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["cli", "productivity", "tasks", "pomodoro", "habits"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "typer[all]>=0.12",
+    "rich>=13",
+]
+
+[project.scripts]
+taskmaster = "taskmaster.taskmaster:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
